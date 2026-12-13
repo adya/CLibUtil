@@ -4,7 +4,9 @@ set(headers ${headers}
 	include/CLIBUtil/detail/SimpleIni.h
 	include/CLIBUtil/detail/XoshiroCpp.hpp
 	include/CLIBUtil/distribution.hpp
+	include/CLIBUtil/distribution+formatting.hpp
 	include/CLIBUtil/editorID.hpp
+	include/CLIBUtil/formatting.hpp
 	include/CLIBUtil/hash.hpp
 	include/CLIBUtil/hotkeys.hpp
 	include/CLIBUtil/numeric.hpp

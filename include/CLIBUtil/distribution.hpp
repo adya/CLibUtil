@@ -125,3 +125,5 @@ namespace clib_util::distribution
 		return get_record(get_record_type(a_str), a_str);
 	}
 }
+
+#include "distribution+formatting.hpp"

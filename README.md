@@ -11,6 +11,9 @@ A header only library of utility functions spun off from CommonLibSSE
   + case insensitive string comparison and equality
   + and others
 
++ formatting.hpp
+  + `std::format` and `fmt` formatters that print forms as `EditorID "Name" [TYPE:1234ABCD]` (CommonLibSSE-NG)
+
 + numeric.hpp
   + float comparison functions 
 
@@ -20,6 +23,7 @@ A header only library of utility functions spun off from CommonLibSSE
 + distribution.hpp
   + `get_configs` function to retrieve all files containing custom suffix and extension
   + other utility functions used in `Distributor` style mods (SPID, KID)
+  + `std::format` and `fmt` formatters that print records as `0x12AB~Mod.esp`
  
  + simpleINI.hpp
     + convenient [SimpleINI](https://github.com/brofield/simpleini) value getter and setter
